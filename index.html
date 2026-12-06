@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="بحث عن التجارة الإلكترونية وآليات عرض المنتجات وإدارة الطلبات.">
+    <title>التجارة الإلكترونية: عرض المنتجات وإدارة الطلبات</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <div class="brand-mark" aria-hidden="true">E</div>
+            <p class="eyebrow">بحث أكاديمي | تطبيقات الإنترنت</p>
+            <h1>التجارة الإلكترونية</h1>
+            <p class="header-subtitle">عرض المنتجات وإدارة الطلبات</p>
+            <div class="student-details">
+                <p><strong>إشراف:</strong> الدكتورة مها زغلول</p>
+                <p><strong>اسم الطالب:</strong> السيد طلعت السيد إبراهيم</p>
+                <p><strong>الرقم الجامعي:</strong> 2503957</p>
+                <p><strong>رقم السكشن:</strong> 23</p>
+            </div>
+            <div class="header-actions">
+                <button class="button button-light" id="welcomeButton" type="button">اضغط للترحيب</button>
+                <button class="button button-outline" id="themeButton" type="button" aria-pressed="false">تغيير لون الصفحة</button>
+            </div>
+            <p id="welcomeMessage" class="welcome-message" role="status" aria-live="polite"></p>
+        </div>
+    </header>
+
+    <nav class="page-nav" aria-label="التنقل داخل البحث">
+        <div class="container nav-links">
+            <a href="#intro">المقدمة</a>
+            <a href="#products">عرض المنتجات</a>
+            <a href="#orders">إدارة الطلبات</a>
+            <a href="#models">النماذج</a>
+            <a href="#examples">أمثلة</a>
+            <a href="#references">المراجع</a>
+        </div>
+    </nav>
+
+    <main class="container page-content">
+        <section class="content-card" id="intro">
+            <span class="section-number">01</span>
+            <h2>المقدمة</h2>
+            <p>
+                شهد الاقتصاد العالمي خلال العقود الأخيرة تحولًا كبيرًا من الأسواق التقليدية إلى الفضاء الرقمي،
+                وأصبحت <strong>التجارة الإلكترونية (E-Commerce)</strong> جزءًا أساسيًا من قطاع التجزئة والخدمات.
+                لم تعد المتاجر الإلكترونية مجرد صفحات لعرض الصور والأسعار، بل أصبحت أنظمة برمجية ولوجستية متكاملة
+                تعمل على مدار الساعة. وتكمن أهميتها في إلغاء الحدود الجغرافية، وتقليل التكاليف التشغيلية،
+                وتقديم تجربة تسوق مخصصة للمستخدم.
+            </p>
+            <p>
+                يهدف هذا التقرير إلى شرح كيفية عرض المنتجات داخل المتاجر الإلكترونية، وكيفية استقبال الطلبات
+                ومعالجتها حتى وصول المنتج إلى العميل.
+            </p>
+        </section>
+
+        <section class="content-card" id="products">
+            <span class="section-number">02</span>
+            <h2>آلية عرض المنتجات في المتاجر الإلكترونية</h2>
+            <h3>أ. صفحات قائمة المنتجات (Product Listing Pages - PLP)</h3>
+            <p>
+                تمثل هذه الصفحات الواجهة الأساسية للمتجر، مثل قسم الهواتف الذكية أو الملابس. وتُستخدم
+                <strong>التصنيفات</strong> لتقسيم المنتجات إلى فئات رئيسية وفرعية، كما تتيح <strong>الفلاتر الديناميكية</strong>
+                تصفية المنتجات حسب السعر والماركة واللون والحجم والتقييم. ويساعد <strong>البحث الذكي</strong>
+                على تصحيح الأخطاء الإملائية وتقديم اقتراحات تلقائية.
+            </p>
+            <p class="example"><strong>مثال:</strong> عند دخول العميل إلى قسم الأحذية الرياضية، يمكن للنظام تصفية المنتجات حسب المقاس المتوفر في المستودع القريب.</p>
+
+            <h3>ب. صفحة تفاصيل المنتج (Product Detail Page - PDP)</h3>
+            <p>
+                تعرض هذه الصفحة معلومات المنتج الأساسية، مثل الصور والفيديو واسم المنتج والسعر والخصومات
+                والرمز التعريفي (SKU)، كما تربط خيارات الألوان والمقاسات بالمخزون المتاح. وتحتوي عادةً على زر
+                واضح مثل «أضف إلى السلة» أو «اشترِ الآن»، إلى جانب تقييمات العملاء ومراجعاتهم.
+            </p>
+
+            <h3>ج. التخصيص والذكاء الاصطناعي</h3>
+            <p>
+                تستخدم المتاجر الحديثة محركات التوصية لعرض منتجات تناسب اهتمامات العميل. ويشمل ذلك
+                <strong>البيع المتقاطع (Cross-selling)</strong>، مثل اقتراح جراب عند شراء هاتف، و<strong>البيع الأعلى
+                (Up-selling)</strong>، مثل اقتراح إصدار أحدث أو أعلى جودة من المنتج.
+            </p>
+
+            <figure class="illustration">
+                <img src="images/ecommerce.svg" alt="رسم توضيحي لعرض المنتجات وانتقال الطلب إلى التجهيز والشحن">
+                <figcaption>شكل توضيحي مبسط لرحلة العميل من تصفح المنتجات إلى تجهيز الطلب وشحنه.</figcaption>
+            </figure>
+        </section>
+
+        <section class="content-card" id="orders">
+            <span class="section-number">03</span>
+            <h2>آلية استقبال الطلبات ومعالجتها (Order Processing &amp; Management)</h2>
+            <p>تمر دورة حياة الطلب بعدة مراحل مترابطة، تبدأ من اختيار المنتجات وتنتهي بتسليمها إلى العميل:</p>
+
+            <h3>المرحلة الأولى: سلة التسوق وإتمام الشراء</h3>
+            <p>
+                تجمع سلة التسوق المنتجات وتحسب التكلفة، وقد تتيح إدخال كوبونات الخصم والضرائب التقديرية.
+                بعد ذلك يدخل العميل عنوانه وبيانات التواصل، أو يشتري كزائر دون إنشاء حساب، ويُحسب سعر التوصيل
+                بحسب الوزن والوجهة.
+            </p>
+
+            <h3>المرحلة الثانية: الدفع والتحقق</h3>
+            <p>
+                يتواصل المتجر مع بوابة الدفع لمعالجة المعاملة المالية، وقد يوفر الدفع الإلكتروني أو الدفع عند الاستلام.
+                وتُستخدم بروتوكولات مثل SSL/TLS لحماية البيانات أثناء انتقالها، كما يمكن تطبيق إجراءات للتحقق
+                من المعاملة وتقليل الاحتيال.
+            </p>
+
+            <h3>المرحلة الثالثة: إدارة الطلب والمخزون</h3>
+            <p>
+                بعد نجاح الطلب، يُحدّث المخزون لحجز الكمية المطلوبة وتجنب البيع الزائد، ثم يُرسل أمر تجهيز الطلب
+                إلى نظام إدارة المستودع. وتشمل العملية تجميع المنتجات من أماكنها وتعبئتها وتجهيزها للشحن.
+            </p>
+
+            <h3>المرحلة الرابعة: الشحن وتتبع الطلب</h3>
+            <p>
+                تُنشأ بوليصة الشحن التي تتضمن عنوان العميل وبيانات التتبع، ثم تستلم شركة الشحن الطرد.
+                ويمكن إرسال إشعارات ورسائل للعميل تتضمن رابط تتبع الشحنة وتحديثات حالتها.
+            </p>
+        </section>
+
+        <section class="content-card" id="models">
+            <span class="section-number">04</span>
+            <h2>نماذج إدارة الطلبات والمخزون</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>النموذج</th>
+                            <th>آلية العمل</th>
+                            <th>الميزة الرئيسية</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>التخزين الذاتي (In-house Warehousing)</td>
+                            <td>يخزن المتجر البضائع في مستودع خاص ويحدّث المخزون مباشرة.</td>
+                            <td>تحكم أكبر في الجودة والتغليف ومرونة التشغيل.</td>
+                        </tr>
+                        <tr>
+                            <td>الدروب شيبينج (Dropshipping)</td>
+                            <td>يعرض المتجر منتجات المورد، ثم يحوّل الطلب إليه دون الاحتفاظ بمخزون فعلي.</td>
+                            <td>تقليل تكاليف التخزين والحاجة إلى رأس مال للمخزون.</td>
+                        </tr>
+                        <tr>
+                            <td>الاستيفاء عبر طرف ثالث (3PL)</td>
+                            <td>تتولى شركة خارجية تخزين الطلبات وتجهيزها وشحنها.</td>
+                            <td>الاستفادة من بنية جاهزة وتسهيل التوسع.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="content-card" id="examples">
+            <span class="section-number">05</span>
+            <h2>أمثلة تطبيقية واقعية</h2>
+            <ul class="feature-list">
+                <li><strong>متاجر الملابس الإلكترونية:</strong> تركز على عرض الصور والخيارات وربط المقاسات بالمخزون وأنظمة الشحن.</li>
+                <li><strong>منصات طلب الطعام والبقالة:</strong> تعتمد على معالجة الطلبات بسرعة وتتبع المندوب عبر الخرائط وتحديث حالة الطلب.</li>
+            </ul>
+        </section>
+
+        <section class="content-card">
+            <span class="section-number">06</span>
+            <h2>الخاتمة والتوصيات</h2>
+            <p>
+                لا يتوقف نجاح المتجر الإلكتروني على تصميم واجهة جذابة فقط، بل يعتمد أيضًا على كفاءة الأنظمة الخلفية
+                التي تدير استقبال الطلبات وتنفيذها. ويُعد التنسيق بين عرض المنتجات وبوابات الدفع وإدارة المخازن
+                والخدمات اللوجستية عاملًا أساسيًا في تحسين تجربة العميل ورفع كفاءة التشغيل.
+            </p>
+        </section>
+
+        <section class="content-card" id="references">
+            <span class="section-number">07</span>
+            <h2>المراجع والمصادر</h2>
+            <ul class="references-list">
+                <li>Laudon, K. C., &amp; Traver, C. G. (2023). <em>E-Commerce: Business, Technology, Society</em>. Pearson Education.</li>
+                <li>Chaffey, D. (2019). <em>Digital Business and E-Commerce Management</em>. FT Publishing International.</li>
+                <li><a href="https://www.freshworks.com/" target="_blank" rel="noopener noreferrer">Freshworks</a> — معلومات وأدلة حول إدارة طلبات التجارة الإلكترونية.</li>
+                <li><a href="https://www.shopify.com/" target="_blank" rel="noopener noreferrer">Shopify</a> — موارد عن كتالوجات المنتجات وأنظمة إتمام الشراء.</li>
+                <li><a href="https://aws.amazon.com/" target="_blank" rel="noopener noreferrer">Amazon Web Services (AWS)</a> — موارد عن بناء تطبيقات تجارة إلكترونية قابلة للتوسع.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>إعداد الطالب: السيد طلعت السيد إبراهيم | سكشن 23</p>
+            <p>التجارة الإلكترونية: عرض المنتجات وإدارة الطلبات</p>
+        </div>
+    </footer>
+</body>
+</html>
